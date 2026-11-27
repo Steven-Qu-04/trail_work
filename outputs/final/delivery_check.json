@@ -1,0 +1,75 @@
+{
+  "summary": {
+    "checks": 12,
+    "passed": 12,
+    "failed": 0,
+    "all_passed": true
+  },
+  "pending_user_actions": [
+    "本人填写 README 手写声明",
+    "本人检查 Git diff 并提交",
+    "可选：完整全新环境下载安装后的端到端重跑"
+  ],
+  "checks": [
+    {
+      "check_id": "README_SECTIONS",
+      "passed": true,
+      "detail": "required_sections=11"
+    },
+    {
+      "check_id": "README_HANDWRITE_SECTION",
+      "passed": true,
+      "detail": "手写板块保留且仍等待本人录入"
+    },
+    {
+      "check_id": "README_VALIDATION_METRICS",
+      "passed": true,
+      "detail": "README 验证指标与 summary.json 一致"
+    },
+    {
+      "check_id": "README_TEST_METRICS",
+      "passed": true,
+      "detail": "README 测试指标与 summary.json 一致"
+    },
+    {
+      "check_id": "README_MODEL",
+      "passed": true,
+      "detail": "model=hgb_hybrid_default"
+    },
+    {
+      "check_id": "README_COMMAND_SCRIPTS_EXIST",
+      "passed": true,
+      "detail": "scripts=['qa/verify_phase3.py', 'qa/verify_phase4.py', 'qa/verify_phase5.py', 'qa/verify_phases_1_2.py', 'src/finalize.py', 'src/predict.py', 'src/preprocess.py', 'src/split.py', 'src/train.py', 'src/train_improved.py']"
+    },
+    {
+      "check_id": "README_ENV",
+      "passed": true,
+      "detail": "env_name=trail_work, dependencies=10"
+    },
+    {
+      "check_id": "FINAL_AUTOMATED_QUALITY",
+      "passed": true,
+      "detail": "qa_audits=4"
+    },
+    {
+      "check_id": "TEST_SEALED_FOR_SELECTION",
+      "passed": true,
+      "detail": "最终摘要记录测试集在模型选择阶段未使用"
+    },
+    {
+      "check_id": "MODEL_MANIFEST_EXISTS",
+      "passed": true,
+      "detail": "最终模型与模型清单存在"
+    },
+    {
+      "check_id": "NO_OBVIOUS_API_KEY",
+      "passed": true,
+      "detail": "README、env.yml 和 src 代码中未发现明显 API 密钥"
+    },
+    {
+      "check_id": "GITIGNORE_CACHE",
+      "passed": true,
+      "detail": "Python 缓存已加入 .gitignore"
+    }
+  ]
+}

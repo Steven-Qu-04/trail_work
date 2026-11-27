@@ -1,0 +1,205 @@
+{
+  "input": {
+    "path": "C:\\Users\\ZhuYu\\Desktop\\学习\\大创\\开放性实验\\trail_work\\Lipophilicity.csv",
+    "sha256": "8961bb79036028a6ea509dd2c285ffd45c396b9ff8ab91da2590fc7cb39527d9",
+    "rows": 4200,
+    "columns": [
+      "CMPD_CHEMBLID",
+      "exp",
+      "smiles"
+    ],
+    "unexpected_columns": []
+  },
+  "settings": {
+    "max_smiles_length": 512,
+    "max_heavy_atoms": 200,
+    "label_min": -3.0,
+    "label_max": 6.0
+  },
+  "software": {
+    "python": "3.11.17",
+    "pandas": "3.1.1",
+    "numpy": "2.4.6",
+    "rdkit": "2026.03.1",
+    "pyyaml": "6.0.3"
+  },
+  "column_audit": {
+    "CMPD_CHEMBLID": {
+      "dtype_as_read": "str",
+      "blank": 0,
+      "unique_nonblank": 3790,
+      "min_length_nonblank": 7,
+      "max_length_nonblank": 22
+    },
+    "exp": {
+      "dtype_as_read": "str",
+      "blank": 1,
+      "unique_nonblank": 548,
+      "min_length_nonblank": 1,
+      "max_length_nonblank": 16
+    },
+    "smiles": {
+      "dtype_as_read": "str",
+      "blank": 1,
+      "unique_nonblank": 3784,
+      "min_length_nonblank": 5,
+      "max_length_nonblank": 6000
+    }
+  },
+  "id_audit": {
+    "pattern": "^CHEMBL\\d+$",
+    "valid_format": 4191,
+    "invalid_format": 9,
+    "invalid_records": [
+      {
+        "source_row": 3792,
+        "CMPD_CHEMBLID": "CHEMBL_BLANK_EXP",
+        "kept": false,
+        "reject_reasons": "label_blank"
+      },
+      {
+        "source_row": 3858,
+        "CMPD_CHEMBLID": "CHEMBL_HUGE_2",
+        "kept": false,
+        "reject_reasons": "smiles_too_long"
+      },
+      {
+        "source_row": 3932,
+        "CMPD_CHEMBLID": "CHEMBL_HUGE_1",
+        "kept": false,
+        "reject_reasons": "smiles_too_long"
+      },
+      {
+        "source_row": 3961,
+        "CMPD_CHEMBLID": "CHEMBL_RDKit_FAIL_2",
+        "kept": false,
+        "reject_reasons": "smiles_rdkit_parse_failed"
+      },
+      {
+        "source_row": 4048,
+        "CMPD_CHEMBLID": "CHEMBL_BAD_EXP_EXTREME",
+        "kept": false,
+        "reject_reasons": "label_out_of_domain_range"
+      },
+      {
+        "source_row": 4050,
+        "CMPD_CHEMBLID": "CHEMBL_BLANK_SMILES",
+        "kept": false,
+        "reject_reasons": "smiles_blank"
+      },
+      {
+        "source_row": 4085,
+        "CMPD_CHEMBLID": "CHEMBL_BAD_EXP_TEXT",
+        "kept": false,
+        "reject_reasons": "label_non_numeric"
+      },
+      {
+        "source_row": 4116,
+        "CMPD_CHEMBLID": "ljiohohoihoa",
+        "kept": false,
+        "reject_reasons": "conflicting_labels_same_canonical_smiles"
+      },
+      {
+        "source_row": 4124,
+        "CMPD_CHEMBLID": "CHEMBL_RDKit_FAIL_1",
+        "kept": false,
+        "reject_reasons": "smiles_rdkit_parse_failed"
+      }
+    ],
+    "used_as_model_feature": false
+  },
+  "label_audit": {
+    "raw": {
+      "count": 4198,
+      "missing": 2,
+      "mean": 240.39547879942833,
+      "std": 15433.961048097055,
+      "min": -1.5,
+      "q1": 1.41,
+      "median": 2.36,
+      "q3": 3.1,
+      "max": 999999.0
+    },
+    "clean": {
+      "count": 3778,
+      "missing": 0,
+      "mean": 2.184055055584966,
+      "std": 1.2041869499230407,
+      "min": -1.5,
+      "q1": 1.4,
+      "median": 2.36,
+      "q3": 3.1,
+      "max": 4.5
+    },
+    "domain_filter": {
+      "min": -3.0,
+      "max": 6.0,
+      "reason": "Domain plausibility check for measured logD values."
+    }
+  },
+  "smiles_audit": {
+    "blank": 1,
+    "too_long": 2,
+    "rdkit_parse_failed": 2,
+    "canonicalization_failed": 0,
+    "too_many_heavy_atoms": 0,
+    "heavy_atom_min": 7,
+    "heavy_atom_median": 28.0,
+    "heavy_atom_max": 115
+  },
+  "duplicates": {
+    "exact_duplicate_rows": 410,
+    "raw_duplicate_id_rows": 410,
+    "raw_duplicate_smiles_rows": 415,
+    "canonical_same_label_collapsed_rows": 0,
+    "canonical_conflict_groups": 2,
+    "canonical_conflict_rows": 4
+  },
+  "canonical_conflict_groups": [
+    {
+      "canonical_smiles": "CC(C)C(NC(=O)Cn1c(-c2ccccc2)ccc(NC(=O)CN2C(=O)CCC2=O)c1=O)C(=O)C(F)(F)F",
+      "compound_ids": [
+        "CHEMBL325713",
+        "CHEMBL987654321"
+      ],
+      "labels": [
+        0.96,
+        -1.03
+      ],
+      "source_rows": [
+        1794,
+        3845
+      ]
+    },
+    {
+      "canonical_smiles": "O=C(O)C[C@H](O)C[C@H](O)/C=C/c1c(C2CC2)nc2ccccc2c1-c1ccc(F)cc1",
+      "compound_ids": [
+        "CHEMBL1201753",
+        "ljiohohoihoa"
+      ],
+      "labels": [
+        0.91,
+        3.44
+      ],
+      "source_rows": [
+        2109,
+        4116
+      ]
+    }
+  ],
+  "removal_reason_counts": {
+    "conflicting_labels_same_canonical_smiles": 4,
+    "duplicate_exact_input": 410,
+    "label_blank": 1,
+    "label_non_numeric": 1,
+    "label_out_of_domain_range": 1,
+    "smiles_blank": 1,
+    "smiles_rdkit_parse_failed": 2,
+    "smiles_too_long": 2
+  },
+  "pipeline": {
+    "input_rows": 4200,
+    "kept_rows": 3778,
+    "removed_rows": 422
+  }
+}

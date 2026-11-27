@@ -1,0 +1,240 @@
+{
+  "input": {
+    "train_path": "C:\\Users\\ZhuYu\\Desktop\\学习\\大创\\开放性实验\\trail_work\\outputs\\phase2\\train.csv",
+    "train_sha256": "f1b73f72342ef4ef3568881395f77fb7652bc446ab60d0a7f962114917b9251a",
+    "valid_path": "C:\\Users\\ZhuYu\\Desktop\\学习\\大创\\开放性实验\\trail_work\\outputs\\phase2\\valid.csv",
+    "valid_sha256": "ff75d70f17bff207243fe2657eab3db740e6cf38730258e8335d35bd777bae02",
+    "baseline_summary": "C:\\Users\\ZhuYu\\Desktop\\学习\\大创\\开放性实验\\trail_work\\outputs\\phase3\\model_selection.json",
+    "test_used": false
+  },
+  "literature": {
+    "molecule_net": {
+      "title": "MoleculeNet: a benchmark for molecular machine learning",
+      "doi": "10.1039/C7SC02664A",
+      "idea_used": "Scaffold-based evaluation of unseen molecular cores."
+    },
+    "wl_graph_kernel": {
+      "title": "Weisfeiler-Lehman Graph Kernels",
+      "venue": "Journal of Machine Learning Research, 2011",
+      "idea_used": "Iterative neighborhood-label refinement."
+    },
+    "dmpnn": {
+      "title": "Analyzing Learned Molecular Representations for Property Prediction",
+      "doi": "10.1021/acs.jcim.9b00237",
+      "idea_used": "Message-passing intuition only; full D-MPNN was not reproduced."
+    }
+  },
+  "features": {
+    "morgan_radius": 2,
+    "morgan_bits": 2048,
+    "descriptor_names": [
+      "MolWt",
+      "MolLogP",
+      "NumHDonors",
+      "NumHAcceptors",
+      "NumRotatableBonds",
+      "TPSA",
+      "RingCount",
+      "NumAromaticRings",
+      "NumAliphaticRings",
+      "NumSaturatedRings",
+      "FractionCSP3",
+      "HeavyAtomCount",
+      "NumHeteroatoms",
+      "LabuteASA",
+      "BertzCT",
+      "Chi0",
+      "Chi1",
+      "Kappa1",
+      "Kappa2",
+      "Kappa3",
+      "NumRadicalElectrons",
+      "MaxPartialCharge",
+      "MinPartialCharge",
+      "MaxAbsPartialCharge",
+      "MinAbsPartialCharge"
+    ],
+    "descriptor_count": 25,
+    "wl_radius": 3,
+    "wl_bits": 2048,
+    "hybrid_feature_count": 4121,
+    "extraction_seconds": 26.689409400045406
+  },
+  "baseline": {
+    "name": "hist_gradient_boosting_lr_0.05",
+    "family": "hist_gradient_boosting",
+    "feature_view": "combined",
+    "parameters": {
+      "learning_rate": 0.05,
+      "max_iter": 300,
+      "max_leaf_nodes": 31,
+      "min_samples_leaf": 20,
+      "l2_regularization": 1.0,
+      "early_stopping": false,
+      "random_state": 42
+    },
+    "rationale": "Stage-three validation-selected baseline.",
+    "train_rmse": 0.2612366432406676,
+    "train_mae": 0.19789398910746292,
+    "train_r2": 0.9529093069931359,
+    "valid_rmse": 0.7952148560796412,
+    "valid_mae": 0.6076013159569933,
+    "valid_r2": 0.5492060236825825,
+    "valid_pearson": 0.7412794025888776,
+    "valid_spearman": 0.7366030736666369,
+    "valid_max_abs_error": 3.426147469967905,
+    "fit_and_predict_seconds": null
+  },
+  "candidates": [
+    {
+      "name": "hgb_hybrid_default",
+      "family": "hist_gradient_boosting",
+      "feature_view": "morgan_wl_desc",
+      "parameters": {
+        "learning_rate": 0.05,
+        "max_iter": 300,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 20,
+        "l2_regularization": 1.0,
+        "early_stopping": false,
+        "random_state": 42
+      },
+      "rationale": "Three-view fusion with the stage-three HGB settings.",
+      "train_rmse": 0.22128462854398862,
+      "train_mae": 0.16732483955794827,
+      "train_r2": 0.9662114631261886,
+      "valid_rmse": 0.771400304976637,
+      "valid_mae": 0.5933708420745435,
+      "valid_r2": 0.5758018727218155,
+      "valid_pearson": 0.759434092326678,
+      "valid_spearman": 0.7445434524444924,
+      "valid_max_abs_error": 3.343906846820404,
+      "fit_and_predict_seconds": 41.66700070002116
+    },
+    {
+      "name": "hgb_hybrid_regularized",
+      "family": "hist_gradient_boosting",
+      "feature_view": "morgan_wl_desc",
+      "parameters": {
+        "learning_rate": 0.03,
+        "max_iter": 400,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 30,
+        "l2_regularization": 10.0,
+        "early_stopping": false,
+        "random_state": 42
+      },
+      "rationale": "Increase regularization to reduce train-valid gap.",
+      "train_rmse": 0.43184868487944555,
+      "train_mae": 0.326893107210845,
+      "train_r2": 0.8713143575170921,
+      "valid_rmse": 0.7719164803115665,
+      "valid_mae": 0.5985192065442443,
+      "valid_r2": 0.5752339863293976,
+      "valid_pearson": 0.7604161448080475,
+      "valid_spearman": 0.7467334613607757,
+      "valid_max_abs_error": 3.512162302838963,
+      "fit_and_predict_seconds": 31.763821200001985
+    },
+    {
+      "name": "hgb_wl_desc",
+      "family": "hist_gradient_boosting",
+      "feature_view": "wl_desc",
+      "parameters": {
+        "learning_rate": 0.05,
+        "max_iter": 300,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 20,
+        "l2_regularization": 1.0,
+        "early_stopping": false,
+        "random_state": 42
+      },
+      "rationale": "Test whether graph-neighborhood hashes complement descriptors.",
+      "train_rmse": 0.23143954146270038,
+      "train_mae": 0.17546386537262829,
+      "train_r2": 0.9630391446751538,
+      "valid_rmse": 0.7943632083246444,
+      "valid_mae": 0.610372223613178,
+      "valid_r2": 0.5501710763187355,
+      "valid_pearson": 0.7418080976912746,
+      "valid_spearman": 0.7321380651074749,
+      "valid_max_abs_error": 3.2437012851534814,
+      "fit_and_predict_seconds": 21.80712069995934
+    },
+    {
+      "name": "extra_trees_hybrid",
+      "family": "extra_trees",
+      "feature_view": "morgan_wl_desc",
+      "parameters": {
+        "n_estimators": 120,
+        "max_features": "sqrt",
+        "min_samples_leaf": 1,
+        "max_depth": null,
+        "random_state": 42,
+        "n_jobs": 1
+      },
+      "rationale": "Randomized tree ensemble on the fused representation.",
+      "train_rmse": 0.030930120269553708,
+      "train_mae": 0.004163514876452926,
+      "train_r2": 0.9993398690273119,
+      "valid_rmse": 0.9210820180949706,
+      "valid_mae": 0.7355218866353127,
+      "valid_r2": 0.3952084118164876,
+      "valid_pearson": 0.650130687278682,
+      "valid_spearman": 0.6296513085095158,
+      "valid_max_abs_error": 3.088861111111111,
+      "fit_and_predict_seconds": 9.24557279999135
+    },
+    {
+      "name": "hgb_hybrid_absolute_loss",
+      "family": "hist_gradient_boosting",
+      "feature_view": "morgan_wl_desc",
+      "parameters": {
+        "learning_rate": 0.05,
+        "max_iter": 300,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 20,
+        "l2_regularization": 1.0,
+        "early_stopping": false,
+        "random_state": 42,
+        "loss": "absolute_error"
+      },
+      "rationale": "Robust loss may reduce the impact of extreme logD values.",
+      "train_rmse": 0.41804258152303103,
+      "train_mae": 0.24094715977678585,
+      "train_r2": 0.8794109331876315,
+      "valid_rmse": 0.7856839286035437,
+      "valid_mae": 0.6031597945574481,
+      "valid_r2": 0.5599471139132337,
+      "valid_pearson": 0.7514161669029126,
+      "valid_spearman": 0.732155992618555,
+      "valid_max_abs_error": 3.747860770371097,
+      "fit_and_predict_seconds": 42.765474100015126
+    }
+  ],
+  "selected_model": {
+    "name": "hgb_hybrid_default",
+    "source": "stage4_candidate",
+    "valid_metrics": {
+      "rmse": 0.771400304976637,
+      "mae": 0.5933708420745435,
+      "r2": 0.5758018727218155,
+      "pearson": 0.759434092326678,
+      "spearman": 0.7445434524444924,
+      "max_abs_error": 3.343906846820404,
+      "residual_mean": -0.022824302655859083,
+      "residual_std": 0.7717434167554293
+    }
+  },
+  "analysis": {
+    "relative_change_vs_baseline": 0.029947316654027757
+  },
+  "compute": {
+    "device": "CPU",
+    "gpu_used": false,
+    "deep_learning_framework": null,
+    "implementation": "RDKit + scikit-learn"
+  },
+  "model_artifact": "C:\\Users\\ZhuYu\\Desktop\\学习\\大创\\开放性实验\\trail_work\\models\\phase4_best.joblib",
+  "test_policy": "No test data was read or evaluated in phase four."
+}

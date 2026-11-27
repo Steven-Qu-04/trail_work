@@ -1,0 +1,140 @@
+{
+  "summary": {
+    "checks": 26,
+    "passed": 26,
+    "failed": 0,
+    "all_passed": true
+  },
+  "checks": [
+    {
+      "check_id": "P1_RAW_SHA256",
+      "passed": true,
+      "detail": "阶段一报告记录的原始数据哈希与当前文件一致"
+    },
+    {
+      "check_id": "P1_AUDIT_ROW_COUNT",
+      "passed": true,
+      "detail": "raw=4200, record_audit=4200"
+    },
+    {
+      "check_id": "P1_AUDIT_SOURCE_ROWS",
+      "passed": true,
+      "detail": "逐行审计覆盖 CSV 的每一个数据行且没有重复来源行"
+    },
+    {
+      "check_id": "P1_KEPT_COUNT_MATCHES_CLEAN",
+      "passed": true,
+      "detail": "kept audit=3778, cleaned=3778"
+    },
+    {
+      "check_id": "P1_REMOVED_COUNT_MATCHES_AUDIT",
+      "passed": true,
+      "detail": "excluded audit=422, excluded file=422"
+    },
+    {
+      "check_id": "P1_KEPT_AND_EXCLUDED_DISJOINT",
+      "passed": true,
+      "detail": "kept 与 excluded 的来源行互不重叠"
+    },
+    {
+      "check_id": "P1_CLEAN_SCHEMA",
+      "passed": true,
+      "detail": "columns=['CMPD_CHEMBLID', 'exp', 'smiles']"
+    },
+    {
+      "check_id": "P1_CLEAN_NO_MISSING",
+      "passed": true,
+      "detail": "missing={'CMPD_CHEMBLID': 0, 'exp': 0, 'smiles': 0}"
+    },
+    {
+      "check_id": "P1_CLEAN_UNIQUE_IDS_AND_SMILES",
+      "passed": true,
+      "detail": "duplicate_ids=0, duplicate_smiles=0"
+    },
+    {
+      "check_id": "P1_CLEAN_LABELS_NUMERIC",
+      "passed": true,
+      "detail": "dtype=float64"
+    },
+    {
+      "check_id": "P1_CLEAN_LABEL_RANGE",
+      "passed": true,
+      "detail": "range=[-1.5, 4.5]"
+    },
+    {
+      "check_id": "P1_CLEAN_CANONICAL_SMILES",
+      "passed": true,
+      "detail": "全部清洗后 SMILES 重新解析并规范化后与原值一致"
+    },
+    {
+      "check_id": "P1_CLEAN_TRACES_TO_RAW",
+      "passed": true,
+      "detail": "trace_failures=[], total=0"
+    },
+    {
+      "check_id": "P1_EXACT_DUPLICATE_COUNT",
+      "passed": true,
+      "detail": "recomputed=410"
+    },
+    {
+      "check_id": "P1_CONFLICT_REPORT",
+      "passed": true,
+      "detail": "阶段一报告记录 2 组、4 行标签冲突"
+    },
+    {
+      "check_id": "P2_CLEAN_SHA256",
+      "passed": true,
+      "detail": "阶段二报告记录的输入哈希与当前 cleaned.csv 一致"
+    },
+    {
+      "check_id": "P2_ASSIGNMENT_ROW_COUNT",
+      "passed": true,
+      "detail": "assignments=3778, cleaned=3778"
+    },
+    {
+      "check_id": "P2_ASSIGNMENT_UNIQUE_IDS_AND_SMILES",
+      "passed": true,
+      "detail": "split_assignments 中 ID 和 SMILES 均唯一"
+    },
+    {
+      "check_id": "P2_PARTITION_EXACT",
+      "passed": true,
+      "detail": "三个子集的 ID 并集严格等于清洗数据 ID 集合"
+    },
+    {
+      "check_id": "P2_NO_ID_OVERLAP",
+      "passed": true,
+      "detail": "pairwise_id_overlap={'train-valid': 0, 'train-test': 0, 'valid-test': 0}"
+    },
+    {
+      "check_id": "P2_SPLIT_COUNTS",
+      "passed": true,
+      "detail": "counts={'train': 2644, 'valid': 567, 'test': 567}"
+    },
+    {
+      "check_id": "P2_SUBSET_FILES_MATCH_ASSIGNMENTS",
+      "passed": true,
+      "detail": "mismatched_split_files=0"
+    },
+    {
+      "check_id": "P2_SCAFFOLDS_RECOMPUTED",
+      "passed": true,
+      "detail": "独立重算的 Murcko 骨架和分组键与阶段二输出完全一致"
+    },
+    {
+      "check_id": "P2_NO_SCAFFOLD_OVERLAP",
+      "passed": true,
+      "detail": "pairwise_scaffold_overlap={'train-valid': 0, 'train-test': 0, 'valid-test': 0}"
+    },
+    {
+      "check_id": "P2_GROUPS_NOT_SPLIT",
+      "passed": true,
+      "detail": "groups_crossing_splits=0"
+    },
+    {
+      "check_id": "P2_LABELS_MATCH_CLEAN",
+      "passed": true,
+      "detail": "label_mismatches=0"
+    }
+  ]
+}

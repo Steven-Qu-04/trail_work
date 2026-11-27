@@ -1,0 +1,75 @@
+{
+  "summary": {
+    "checks": 13,
+    "passed": 13,
+    "failed": 0,
+    "all_passed": true
+  },
+  "checks": [
+    {
+      "check_id": "P5_TEST_HASH",
+      "passed": true,
+      "detail": "测试报告记录的 test.csv 哈希与当前文件一致"
+    },
+    {
+      "check_id": "P5_MODEL_HASH",
+      "passed": true,
+      "detail": "测试报告记录的模型哈希与当前模型一致"
+    },
+    {
+      "check_id": "P5_MODEL_METADATA",
+      "passed": true,
+      "detail": "candidate=hgb_hybrid_default, trained_on=train.csv only"
+    },
+    {
+      "check_id": "P5_TEST_WAS_SEALED_IN_SELECTION",
+      "passed": true,
+      "detail": "阶段三和阶段四均记录测试集未使用"
+    },
+    {
+      "check_id": "P5_ROW_COUNT",
+      "passed": true,
+      "detail": "input=567, predictions=567"
+    },
+    {
+      "check_id": "P5_STATUS_ALL_OK",
+      "passed": true,
+      "detail": "status_counts={'ok': 567}"
+    },
+    {
+      "check_id": "P5_IDS_AND_LABELS",
+      "passed": true,
+      "detail": "输出 ID 覆盖完整且真实标签与测试输入一致"
+    },
+    {
+      "check_id": "P5_METRICS_RECOMPUTED",
+      "passed": true,
+      "detail": "max_metric_difference=0.000e+00"
+    },
+    {
+      "check_id": "P5_RESIDUALS",
+      "passed": true,
+      "detail": "max_residual_difference=0.000e+00"
+    },
+    {
+      "check_id": "P5_VALID_SMOKE_IDS",
+      "passed": true,
+      "detail": "验证集 smoke 预测 ID 与阶段四验证预测一致"
+    },
+    {
+      "check_id": "P5_VALID_SMOKE_REPRODUCES_PHASE4",
+      "passed": true,
+      "detail": "max_prediction_difference=0.000e+00"
+    },
+    {
+      "check_id": "P5_INFERENCE_HAS_NO_TRAINING",
+      "passed": true,
+      "detail": "fit_calls=0"
+    },
+    {
+      "check_id": "P5_FEATURES_DO_NOT_ACCEPT_TARGET",
+      "passed": true,
+      "detail": "feature_function_arguments=['artifact', 'smiles']"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "data": {
+    "raw_rows": 4200,
+    "cleaned_rows": 3778,
+    "train_rows": 2644,
+    "valid_rows": 567,
+    "test_rows": 567
+  },
+  "selected_model": {
+    "candidate_name": "hgb_hybrid_default",
+    "family": "hist_gradient_boosting",
+    "feature_view": "morgan_wl_desc",
+    "hybrid_feature_count": 4121,
+    "path": "models/phase4_best.joblib",
+    "sha256": "fcf44cd5430fc28a57e78d0a74aa3e4ee2defc58703931df699732be30d71b80",
+    "trained_on": "train.csv only",
+    "train_rows": 2644
+  },
+  "validation_metrics": {
+    "rmse": 0.771400304976637,
+    "mae": 0.5933708420745435,
+    "r2": 0.5758018727218155,
+    "pearson": 0.759434092326678,
+    "spearman": 0.7445434524444924,
+    "max_abs_error": 3.343906846820404,
+    "residual_mean": -0.022824302655859083,
+    "residual_std": 0.7717434167554293
+  },
+  "baseline_validation_metrics": {
+    "rmse": 0.7952148560796412,
+    "mae": 0.6076013159569933,
+    "r2": 0.5492060236825825,
+    "pearson": 0.7412794025888776,
+    "spearman": 0.7366030736666369,
+    "max_abs_error": 3.426147469967905,
+    "residual_mean": -0.020130117742152485,
+    "residual_std": 0.7956619793267408
+  },
+  "test_metrics": {
+    "rmse": 0.7580874353448656,
+    "mae": 0.5624642977145438,
+    "r2": 0.6150315883206561,
+    "pearson": 0.785452436932911,
+    "spearman": 0.7847117249631299,
+    "max_abs_error": 3.4850856874751415,
+    "residual_mean": 0.052558869421257155,
+    "residual_std": 0.7569310465243703
+  },
+  "improvement": {
+    "validation_rmse_reduction": 0.029947316654027757
+  },
+  "evaluation_policy": {
+    "test_used_in_phase3_or_4": false,
+    "test_evaluated_after_model_freeze": true,
+    "test_sha256": "7abc3d9a1c22b3d2afb3fb78fca854d477a8f670f6591042fa765a5715c1eb57"
+  },
+  "final_metrics": {
+    "rmse": 0.7580874353448656,
+    "mae": 0.5624642977145438,
+    "r2": 0.6150315883206561,
+    "pearson": 0.785452436932911,
+    "spearman": 0.7847117249631299,
+    "max_abs_error": 3.4850856874751415,
+    "residual_mean": 0.052558869421257155,
+    "residual_std": 0.7569310465243703
+  }
+}

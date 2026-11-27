@@ -1,0 +1,79 @@
+{
+  "input": {
+    "path": "C:\\Users\\ZhuYu\\Desktop\\学习\\大创\\开放性实验\\trail_work\\outputs\\phase1\\cleaned.csv",
+    "sha256": "17e91f29acf58b5065ecb76a11b70583edb968f337dc09951770c6f7d3a2db83",
+    "rows": 3778,
+    "columns": [
+      "CMPD_CHEMBLID",
+      "exp",
+      "smiles"
+    ]
+  },
+  "settings": {
+    "seed": 42,
+    "train_fraction": 0.7,
+    "valid_fraction": 0.15,
+    "test_fraction": 0.15,
+    "include_chirality": false,
+    "acyclic_grouping": "full canonical SMILES pseudo-scaffold"
+  },
+  "scaffold_audit": {
+    "rows": 3778,
+    "unique_murcko_scaffolds": 2213,
+    "grouping_groups": 2218,
+    "acyclic_molecules": 5,
+    "largest_group_size": 67,
+    "largest_group_key": "c1ccccc1"
+  },
+  "splits": {
+    "train": {
+      "rows": 2644,
+      "fraction": 0.6998411858125992,
+      "scaffold_groups": 1084,
+      "labels": {
+        "count": 2644,
+        "missing": 0,
+        "mean": 2.165934190620272,
+        "std": 1.204061576578477,
+        "min": -1.5,
+        "median": 2.32,
+        "max": 4.5
+      }
+    },
+    "valid": {
+      "rows": 567,
+      "fraction": 0.15007940709370038,
+      "scaffold_groups": 567,
+      "labels": {
+        "count": 567,
+        "missing": 0,
+        "mean": 2.206137566137566,
+        "std": 1.1854377322679268,
+        "min": -1.27,
+        "median": 2.4,
+        "max": 4.38
+      }
+    },
+    "test": {
+      "rows": 567,
+      "fraction": 0.15007940709370038,
+      "scaffold_groups": 567,
+      "labels": {
+        "count": 567,
+        "missing": 0,
+        "mean": 2.24647266313933,
+        "std": 1.2228975217216695,
+        "min": -1.48,
+        "median": 2.5,
+        "max": 4.5
+      }
+    }
+  },
+  "checks": {
+    "each_row_assigned_once": true,
+    "row_count_matches": true,
+    "no_scaffold_leakage": true,
+    "no_duplicate_smiles": true,
+    "all_smiles_canonical": true
+  }
+}

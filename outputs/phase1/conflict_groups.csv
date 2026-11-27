@@ -1,0 +1,5 @@
+source_row,CMPD_CHEMBLID,exp_numeric,canonical_smiles,reject_reasons
+1794,CHEMBL325713,0.96,CC(C)C(NC(=O)Cn1c(-c2ccccc2)ccc(NC(=O)CN2C(=O)CCC2=O)c1=O)C(=O)C(F)(F)F,conflicting_labels_same_canonical_smiles
+2109,CHEMBL1201753,0.91,O=C(O)C[C@H](O)C[C@H](O)/C=C/c1c(C2CC2)nc2ccccc2c1-c1ccc(F)cc1,conflicting_labels_same_canonical_smiles
+3845,CHEMBL987654321,-1.03,CC(C)C(NC(=O)Cn1c(-c2ccccc2)ccc(NC(=O)CN2C(=O)CCC2=O)c1=O)C(=O)C(F)(F)F,conflicting_labels_same_canonical_smiles
+4116,ljiohohoihoa,3.44,O=C(O)C[C@H](O)C[C@H](O)/C=C/c1c(C2CC2)nc2ccccc2c1-c1ccc(F)cc1,conflicting_labels_same_canonical_smiles

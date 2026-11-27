@@ -1,0 +1,70 @@
+{
+  "summary": {
+    "checks": 12,
+    "passed": 12,
+    "failed": 0,
+    "all_passed": true
+  },
+  "checks": [
+    {
+      "check_id": "P3_TRAIN_HASH",
+      "passed": true,
+      "detail": "模型选择摘要记录的 train.csv 哈希与当前文件一致"
+    },
+    {
+      "check_id": "P3_VALID_HASH",
+      "passed": true,
+      "detail": "模型选择摘要记录的 valid.csv 哈希与当前文件一致"
+    },
+    {
+      "check_id": "P3_TEST_NOT_USED",
+      "passed": true,
+      "detail": "阶段三摘要明确记录测试集未使用"
+    },
+    {
+      "check_id": "P3_TRAIN_VALID_DISJOINT",
+      "passed": true,
+      "detail": "训练集和验证集的 SMILES 交集为空"
+    },
+    {
+      "check_id": "P3_PREDICTION_IDS",
+      "passed": true,
+      "detail": "验证预测覆盖全部验证 ID 且每条仅一次"
+    },
+    {
+      "check_id": "P3_TRUE_LABELS",
+      "passed": true,
+      "detail": "预测文件中的真实标签与 valid.csv 完全一致"
+    },
+    {
+      "check_id": "P3_METRICS_RECOMPUTED",
+      "passed": true,
+      "detail": "max_metric_difference=1.110e-16"
+    },
+    {
+      "check_id": "P3_BEST_CANDIDATE",
+      "passed": true,
+      "detail": "best=hist_gradient_boosting_lr_0.05"
+    },
+    {
+      "check_id": "P3_MODEL_ARTIFACT_METADATA",
+      "passed": true,
+      "detail": "artifact=hist_gradient_boosting_lr_0.05, trained_on=train.csv only"
+    },
+    {
+      "check_id": "P3_ARTIFACT_PREDICTIONS",
+      "passed": true,
+      "detail": "max_prediction_difference=0.000e+00"
+    },
+    {
+      "check_id": "P3_BEATS_MEAN_BASELINE",
+      "passed": true,
+      "detail": "best_rmse=0.7952, mean_rmse=1.1851"
+    },
+    {
+      "check_id": "P3_VALIDATION_ONLY_SELECTION",
+      "passed": true,
+      "detail": "阶段三输入摘要中没有测试集路径"
+    }
+  ]
+}

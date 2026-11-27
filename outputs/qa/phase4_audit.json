@@ -1,0 +1,75 @@
+{
+  "summary": {
+    "checks": 13,
+    "passed": 13,
+    "failed": 0,
+    "all_passed": true
+  },
+  "checks": [
+    {
+      "check_id": "P4_TRAIN_HASH",
+      "passed": true,
+      "detail": "阶段四报告的 train.csv 哈希与当前文件一致"
+    },
+    {
+      "check_id": "P4_VALID_HASH",
+      "passed": true,
+      "detail": "阶段四报告的 valid.csv 哈希与当前文件一致"
+    },
+    {
+      "check_id": "P4_TEST_NOT_USED",
+      "passed": true,
+      "detail": "阶段四摘要明确记录测试集未使用"
+    },
+    {
+      "check_id": "P4_TRAIN_VALID_DISJOINT",
+      "passed": true,
+      "detail": "训练集与验证集的 SMILES 交集为空"
+    },
+    {
+      "check_id": "P4_PREDICTION_IDS",
+      "passed": true,
+      "detail": "验证预测覆盖全部验证 ID 且每条一次"
+    },
+    {
+      "check_id": "P4_TRUE_LABELS",
+      "passed": true,
+      "detail": "预测文件中的真实标签与 valid.csv 一致"
+    },
+    {
+      "check_id": "P4_METRICS_RECOMPUTED",
+      "passed": true,
+      "detail": "max_metric_difference=2.220e-16"
+    },
+    {
+      "check_id": "P4_BEST_CANDIDATE",
+      "passed": true,
+      "detail": "best_candidate=hgb_hybrid_default"
+    },
+    {
+      "check_id": "P4_IMPROVES_BASELINE",
+      "passed": true,
+      "detail": "phase4=0.771400, phase3=0.795215"
+    },
+    {
+      "check_id": "P4_ARTIFACT_METADATA",
+      "passed": true,
+      "detail": "artifact=hgb_hybrid_default, trained_on=train.csv only"
+    },
+    {
+      "check_id": "P4_ARTIFACT_PREDICTIONS",
+      "passed": true,
+      "detail": "max_prediction_difference=0.000e+00"
+    },
+    {
+      "check_id": "P4_LITERATURE_METADATA",
+      "passed": true,
+      "detail": "报告包含 MoleculeNet、WL 图核和 D-MPNN 的启发说明"
+    },
+    {
+      "check_id": "P4_NO_DMPNN_OVERCLAIM",
+      "passed": true,
+      "detail": "报告明确说明没有复现完整 D-MPNN"
+    }
+  ]
+}

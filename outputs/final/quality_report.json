@@ -1,0 +1,50 @@
+{
+  "checks": {
+    "required_files_present": true,
+    "raw_rows": 4200,
+    "cleaned_rows": 3778,
+    "split_rows_match_cleaned": true,
+    "model_hash_matches_test_report": true,
+    "test_hash_matches_test_report": true,
+    "test_untouched_during_model_selection": true,
+    "model_trained_on_train_only": true,
+    "all_stage_audits_passed": true
+  },
+  "qa_audits": [
+    {
+      "name": "阶段一、二",
+      "checks": 26,
+      "passed": 26,
+      "failed": 0,
+      "all_passed": true
+    },
+    {
+      "name": "阶段三",
+      "checks": 12,
+      "passed": 12,
+      "failed": 0,
+      "all_passed": true
+    },
+    {
+      "name": "阶段四",
+      "checks": 13,
+      "passed": 13,
+      "failed": 0,
+      "all_passed": true
+    },
+    {
+      "name": "阶段五",
+      "checks": 13,
+      "passed": 13,
+      "failed": 0,
+      "all_passed": true
+    }
+  ],
+  "all_passed": true,
+  "pending_deliverables": [
+    "Final README content",
+    "User-authored authenticity statement",
+    "Git commit",
+    "Full clean-environment installation and experiment rerun"
+  ]
+}

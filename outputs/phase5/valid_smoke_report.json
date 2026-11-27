@@ -1,0 +1,54 @@
+{
+  "generated_at": "2026-11-26T21:16:01.018192+08:00",
+  "input": {
+    "path": "C:\\Users\\ZhuYu\\Desktop\\学习\\大创\\开放性实验\\trail_work\\outputs\\phase2\\valid.csv",
+    "sha256": "ff75d70f17bff207243fe2657eab3db740e6cf38730258e8335d35bd777bae02",
+    "rows": 567,
+    "columns": [
+      "CMPD_CHEMBLID",
+      "exp",
+      "smiles"
+    ],
+    "unexpected_columns": []
+  },
+  "model": {
+    "path": "C:\\Users\\ZhuYu\\Desktop\\学习\\大创\\开放性实验\\trail_work\\models\\phase4_best.joblib",
+    "sha256": "fcf44cd5430fc28a57e78d0a74aa3e4ee2defc58703931df699732be30d71b80",
+    "candidate_name": "hgb_hybrid_default",
+    "family": "hist_gradient_boosting",
+    "feature_view": "morgan_wl_desc",
+    "trained_on": "train.csv only",
+    "train_rows": 2644
+  },
+  "prediction_counts": {
+    "rows": 567,
+    "predicted": 567,
+    "invalid_smiles": 0,
+    "labeled_and_predicted": 567,
+    "label_missing": 0
+  },
+  "metrics": {
+    "rmse": 0.771400304976637,
+    "mae": 0.5933708420745435,
+    "r2": 0.5758018727218155,
+    "pearson": 0.759434092326678,
+    "spearman": 0.7445434524444924,
+    "max_abs_error": 3.343906846820404,
+    "residual_mean": -0.022824302655859083,
+    "residual_std": 0.7717434167554293
+  },
+  "residual_quantiles": {
+    "q05": -1.2863235531828399,
+    "q25": -0.4890196540734569,
+    "median": 0.038471626023452554,
+    "q75": 0.4717183564635542,
+    "q95": 1.0842874229802761
+  },
+  "outputs": {
+    "predictions": "C:\\Users\\ZhuYu\\Desktop\\学习\\大创\\开放性实验\\trail_work\\outputs\\phase5\\valid_smoke_predictions.csv",
+    "largest_errors": "C:\\Users\\ZhuYu\\Desktop\\学习\\大创\\开放性实验\\trail_work\\outputs\\phase5\\valid_smoke_predictions_largest_errors.csv",
+    "report": "C:\\Users\\ZhuYu\\Desktop\\学习\\大创\\开放性实验\\trail_work\\outputs\\phase5\\valid_smoke_report.json",
+    "markdown_report": "C:\\Users\\ZhuYu\\Desktop\\学习\\大创\\开放性实验\\trail_work\\outputs\\phase5\\valid_smoke_report.md"
+  },
+  "status": "complete"
+}

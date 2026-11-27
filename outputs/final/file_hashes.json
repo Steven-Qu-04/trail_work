@@ -1,0 +1,46 @@
+{
+  "Lipophilicity.csv": {
+    "sha256": "8961bb79036028a6ea509dd2c285ffd45c396b9ff8ab91da2590fc7cb39527d9",
+    "bytes": 293730
+  },
+  "env.yml": {
+    "sha256": "3c2294ab1cf12f79abd0ddbfe2cff3ffbaabd286e76294babc79d721ff1f05f2",
+    "bytes": 257
+  },
+  "README.md": {
+    "sha256": "35bac9435ecc89f2835e521a6a892acaa44849161beb09c44898ec83f73a1a03",
+    "bytes": 9569
+  },
+  "outputs/phase1/cleaned.csv": {
+    "sha256": "17e91f29acf58b5065ecb76a11b70583edb968f337dc09951770c6f7d3a2db83",
+    "bytes": 257107
+  },
+  "outputs/phase2/train.csv": {
+    "sha256": "f1b73f72342ef4ef3568881395f77fb7652bc446ab60d0a7f962114917b9251a",
+    "bytes": 179159
+  },
+  "outputs/phase2/valid.csv": {
+    "sha256": "ff75d70f17bff207243fe2657eab3db740e6cf38730258e8335d35bd777bae02",
+    "bytes": 39449
+  },
+  "outputs/phase2/test.csv": {
+    "sha256": "7abc3d9a1c22b3d2afb3fb78fca854d477a8f670f6591042fa765a5715c1eb57",
+    "bytes": 38551
+  },
+  "outputs/phase4/model_comparison.csv": {
+    "sha256": "f2b6e1682eb35adf2414bc66f269e5fa2e547603af1978f0caaa428bddaafd40",
+    "bytes": 2471
+  },
+  "models/phase4_best.joblib": {
+    "sha256": "fcf44cd5430fc28a57e78d0a74aa3e4ee2defc58703931df699732be30d71b80",
+    "bytes": 1403778
+  },
+  "outputs/phase5/test_predictions.csv": {
+    "sha256": "da2896ec85e196276144ca5b983b9faabc35c23828bd139b51f6a8097c33cb9d",
+    "bytes": 101356
+  },
+  "outputs/phase5/test_report.json": {
+    "sha256": "8dc191bc89da6c4cbb967894c8d7883cd6f1fb725f2b77340f0e136e49b3c287",
+    "bytes": 2067
+  }
+}
