@@ -1,0 +1,4 @@
+B 组 | 2049 个特征 | alpha=10 | 验证 RMSE=0.9484 | 验证 MAE=0.7532
+C 组 | 2053 个特征 | alpha=10 | 验证 RMSE=0.8857 | 验证 MAE=0.6956
+B → C 验证 RMSE 降幅 = +0.0628
+C 组模型与标准化参数已保存至 /mnt/c/Users/Yoga/Documents/Codex/trail_work/submission/ridge_c.joblib

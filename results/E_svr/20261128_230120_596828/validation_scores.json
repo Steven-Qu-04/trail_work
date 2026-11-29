@@ -1,0 +1,10 @@
+{
+  "n_validation": 378,
+  "best_C": 10.0,
+  "best_gamma": 0.01,
+  "mean_scaffold_cv_rmse": 0.7574984669111373,
+  "validation_rmse": 0.8207047639328373,
+  "validation_mae": 0.6355323110968906,
+  "ridge_validation_rmse": 0.8628850243857686,
+  "rmse_gain_vs_ridge": 0.04218026045293133
+}

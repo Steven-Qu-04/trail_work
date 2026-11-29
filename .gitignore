@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+/.vscode/
+/prepared/
+/experiments/
+/reports/
+/*.joblib
+/test.csv

@@ -1,0 +1,40 @@
+{
+  "seeds": [
+    11,
+    23,
+    37,
+    53,
+    71
+  ],
+  "epochs": 40,
+  "hidden": 64,
+  "depth": 3,
+  "batch_size": 32,
+  "learning_rate": 0.001,
+  "descriptors": [
+    "MolLogP",
+    "MolWt",
+    "TPSA",
+    "NumHDonors",
+    "NumHAcceptors"
+  ],
+  "n_train": 3023,
+  "n_validation": 378,
+  "ridge_rmse": 0.8628850243857686,
+  "models": {
+    "graph_only": {
+      "mean_rmse": 0.8170342385705603,
+      "sample_sd_rmse": 0.023637821825115472,
+      "gain_vs_ridge": 0.045850785815208295
+    },
+    "graph_plus_descriptors": {
+      "mean_rmse": 0.8271648759885608,
+      "sample_sd_rmse": 0.0578647683302446,
+      "gain_vs_ridge": 0.03572014839720783
+    }
+  },
+  "paired_descriptor_gain": {
+    "mean": -0.010130637418000488,
+    "sample_sd": 0.04002150207907849
+  }
+}

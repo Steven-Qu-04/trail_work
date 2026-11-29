@@ -1,0 +1,23 @@
+{
+  "descriptor_names": [
+    "MolLogP",
+    "MolWt",
+    "TPSA",
+    "NumHDonors",
+    "NumHAcceptors",
+    "carboxyl",
+    "sulfonic_acid",
+    "aliphatic_amine"
+  ],
+  "fingerprint_size": 2048,
+  "n_validation": 378,
+  "best_C": 10.0,
+  "best_gamma": 0.01,
+  "mean_scaffold_cv_rmse": 0.6984096124961101,
+  "validation_rmse": 0.7533948786328254,
+  "validation_mae": 0.576267579025891,
+  "E_validation_rmse": 0.8207047639328373,
+  "D_validation_rmse": 0.80903,
+  "rmse_gain_vs_E": 0.06730988530001192,
+  "rmse_gain_vs_D": 0.055635121367174634
+}

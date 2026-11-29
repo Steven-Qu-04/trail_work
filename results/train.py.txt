@@ -1,0 +1,7 @@
+训练集均值预测的验证 RMSE = 1.2079
+alpha=0.1  验证 RMSE=1.6425  验证 MAE=1.2591
+alpha=1  验证 RMSE=1.2238  验证 MAE=0.9451
+alpha=10  验证 RMSE=0.9480  验证 MAE=0.7525
+alpha=100  验证 RMSE=0.9519  验证 MAE=0.7688
+选定 alpha=10，验证 RMSE=0.9480
+模型已保存到 /mnt/c/Users/Yoga/Documents/Codex/trail_work/submission/morgan_ridge.joblib

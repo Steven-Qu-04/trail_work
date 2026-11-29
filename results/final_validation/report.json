@@ -1,0 +1,9 @@
+{
+  "input": "validation.csv",
+  "seed": 11,
+  "rows": 378,
+  "predicted": 378,
+  "scored": 378,
+  "rmse": 0.7303991548817824,
+  "mae": 0.5643697527280481
+}
