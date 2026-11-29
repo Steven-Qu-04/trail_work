@@ -1,0 +1,36 @@
+{
+  "random_seed": 42,
+  "split_ratios": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "split_counts": {
+    "train": 2646,
+    "test": 566,
+    "val": 566
+  },
+  "target_bounds": {
+    "lower": -3.66,
+    "upper": 8.17
+  },
+  "cleaning": {
+    "原始数据": 4200,
+    "保留数字标签后": 4198,
+    "删除极端标签后": 4197,
+    "过滤 SMILES 长度后": 4194,
+    "成功解析 SMILES 后": 4192,
+    "删除标签冲突后": 4188,
+    "规范化去重后": 3778
+  },
+  "removed": {
+    "outliers": 1,
+    "invalid_smiles_length": 3,
+    "rdkit_parse_failures": 2,
+    "label_conflict_rows": 4,
+    "duplicates": 410
+  },
+  "conflict_groups": 2,
+  "scaffold_groups": 2218,
+  "acyclic_molecules": 5
+}
